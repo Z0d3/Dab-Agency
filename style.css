@@ -1,0 +1,117 @@
+body {
+  font-family: 'Lora', serif;
+  background-color: #f3efe2;
+  color: #2e2e2e;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  color: #4a3b28;
+}
+
+.logo {
+  font-size: 2.8em;
+  letter-spacing: 1px;
+  color: #d4af37;
+}
+
+header {
+  background-color: #2e2e2e;
+  color: #e6d5b8;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+nav a {
+  color: #e6d5b8;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  background: #ffffff;
+  margin: 30px auto;
+  padding: 30px;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+ul {
+  padding-left: 20px;
+  list-style: square;
+}
+
+a {
+  color: #4a3b28;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #a67c00;
+}
+
+footer {
+  text-align: center;
+  background: #e6d5b8;
+  color: #2e2e2e;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+/* FORMULAIRE DE CONTACT */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact-form label {
+  font-weight: bold;
+  color: #4a3b28;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #c4b9a8;
+  border-radius: 8px;
+  font-family: 'Lora', serif;
+  font-size: 1em;
+  background-color: #faf8f3;
+}
+
+.contact-form button {
+  padding: 12px;
+  background-color: #d4af37;
+  color: #2e2e2e;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #bfa131;
+}
+
+/* IMAGE PRINCIPALE */
+.image-principale {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
